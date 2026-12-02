@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "commands"
             }
+          },
+          {
+            "id": "4cc8f77ba42b046d",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -184,7 +197,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0f5eca85766e0b1b",
+  "active": "4cc8f77ba42b046d",
   "lastOpenFiles": [
     "content/3-Resources/tech/devops/k8s/k8s networking.md",
     "content/3-Resources/tech/devops/k8s/commands.md",
