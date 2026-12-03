@@ -7,7 +7,6 @@ description: '"Untitled"'
 ---
 # december
 
-wed 2 - dh
 thu 3 - dh, ravenna georg
 fri 4 - dh, kiyoni bday
 sat 5 - dh
