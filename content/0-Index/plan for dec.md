@@ -7,9 +7,7 @@ description: '"Untitled"'
 ---
 # december
 
-thu 3 - dh, ravenna georg
-fri 4 - dh, kiyoni bday
-sat 5 - dh
+sat 5 - dh - finish all chapters
 sun 6 - fai
 mon 7 - fai
 tue 8 - fai, [meeting]

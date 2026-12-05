@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/0-Index/plan for dec.md",
+                "file": "content/3-Resources/uni/digital health/ch1 - overview.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "plan for dec"
+              "title": "ch1 - overview"
             }
           }
         ]
@@ -186,8 +186,10 @@
   },
   "active": "0f5eca85766e0b1b",
   "lastOpenFiles": [
-    "content/0-Index/learning CICD with Azure DevOps.md",
+    "content/3-Resources/uni/digital health/ch-2.md",
+    "content/3-Resources/uni/digital health/ch1 - overview.md",
     "content/0-Index/plan for dec.md",
+    "content/0-Index/learning CICD with Azure DevOps.md",
     "content/3-Resources/tech/devops/k8s/commands.md",
     "content/3-Resources/tech/devops/k8s/k8s networking.md",
     "content/3-Resources/tech/devops/k8s/k8s monitoring.md",
@@ -210,8 +212,6 @@
     "content/3-Resources/tech/devops/k8s/namespaces.md",
     "content/3-Resources/tech/devops/k8s/kubernetes.md",
     "content/3-Resources/tech/devops/k8s/kubectl.md",
-    "content/3-Resources/tech/devops/k8s/k8s storage.md",
-    "content/3-Resources/tech/devops/k8s/persistent volumes.md",
     "content/assets/Pasted image 20261024103936.png",
     "content/3-Resources/uni/digital health",
     "content/assets/Pasted image 20261018223543.png",
