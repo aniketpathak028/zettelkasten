@@ -52,7 +52,6 @@ points to note for the class and exam:
 	- understands the situation of the user
 	- uses this information to adapt its behavior or outputs
 
-### What context awareness means
 
 A context-aware system does two things:
 
