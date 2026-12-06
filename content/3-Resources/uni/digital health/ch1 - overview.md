@@ -191,7 +191,7 @@ These are the four problems that make it hard to bring health apps into real med
 
 **4. App store and national revenue handling.** Apps are sold through Apple and Google's global stores, but healthcare is paid for nationally, through health insurance. That raises practical questions: how does a German insurer reimburse an app bought from a US app store, and how do prescriptions work?
 
-**How these link to DiGA (quiz questions 6–8):** the DiGA system is Germany's answer to these challenges.
+18. **How these link to DiGA (quiz questions 6–8):** the DiGA system is Germany's answer to these challenges.
 
 - Privacy: an approved app must meet data-protection requirements.
 - Evidence: it must show a positive care effect.
@@ -200,7 +200,11 @@ These are the four problems that make it hard to bring health apps into real med
 
 Ongoing evaluation, combining self-certification with continuous monitoring, addresses the "continuously" part of challenge 2.
 
-Don't confuse these four app challenges with the **three DTx challenges** from slide 66 (evidence, privacy, adoption). They overlap but are separate lists, and a question could use either.
+Don't confuse these four app challenges with the **three DTx challenges**:
+- evidence
+- privacy
+- adoption
+They overlap but are separate lists, and a question could use either.
 
 
 
