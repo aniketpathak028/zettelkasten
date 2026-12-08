@@ -36,7 +36,7 @@ description: medical mobile and ambient data
 		- **An on-body computing device acts as intermediary and data preprocessor.** The phone or watch collects the raw signals and processes them before sending them on.
 		- **Continuous measurement**
 		
-**three types of mobile data**
+- **three types of mobile data**
 
 | Type                | Example               |
 | ------------------- | --------------------- |
@@ -78,13 +78,80 @@ description: medical mobile and ambient data
 	4. **Data compression**: reduce dimensions, e.g. with **PCA**.
 	5. **Data cleaning and preprocessing**: remove irrelevant or redundant data.
 
+- ambient data
+	- **Ambient data** is collected from the **surrounding environment** where people live, work or move. The sensor is **not worn on the body** but built into the environment: smart homes, smart buildings, cities and public spaces, IoT infrastructure.
+	- types - physical quantities, activity data, behavioural data, user state data
 
+|Type|Example|Plain words|
+|---|---|---|
+|Physical quantities|Temperature, humidity, pollution, oxygen|What the air and room are like|
+|Activity data|Cooking, working at the desk|What the person is doing, seen by room sensors|
+|Behavioural data|Eating schedules, meal types|Patterns of behaviour over time|
+|User state data|Stress level|How the person is, e.g. from a camera or voice in the room|
 
+**The three characteristics:**
 
+1. Measured by sensors **mounted in buildings or the field**
+2. Uses **IoT devices and cloud infrastructure**
+3. **Continuous** measurement
 
+**Examples:**
+- **Air quality:** the WHO links an estimated 4.2 million premature deaths worldwide to ambient air pollution. This is the exposome being measured by the environment.
+- **Smart kitchen** (FoodieFooderson, a conversational agent): it observes cooking and eating behaviour.
+- **Smart home sensors** for elderly people: slide 39's "mind the gap" point is that mobile and ambient data are missing exactly where older people need monitoring most.
 
+### Mobile vs ambient: the comparison to learn
 
+|                     | Mobile                                                             | Ambient                                                    |
+| ------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------- |
+| Where the sensor is | **On the body**                                                    | **In the environment** (building or field)                 |
+| Infrastructure      | **On-body device** (phone, watch) as intermediary and preprocessor | **IoT devices + cloud**                                    |
+| Continuous?         | Yes                                                                | Yes                                                        |
+| Data types          | Physical quantities, activity, user state                          | Physical quantities, activity, **behavioural**, user state |
+The 3 scopes of data:
+- medical data - collected in clinical settings
+- hospital ambient data - sensors in the hospital itself e.g. tracking surgical workflow in the OR 
+- mobile ambient data - daily life outside hospital
 
+![[Pasted image 20261208150547.png]]
+
+observe the patient at every level → collect it with sensors → fuse it → analyse it for decisions, discovery and disease models.
+
+- integration principles
+**The problem:** data is created **independently** by different stakeholders, for example in different EMRs. Each system has its own **database schema**, limited interfaces, and many people controlling it. Hospital A's lab system and hospital B's don't speak the same language.
+
+**The goal of data integration:** tie the different sources together under **one common schema**, giving a higher-level abstraction.
+
+**How it works (the diagram):**
+
+- A **query** goes to a **mediated schema**: a single shared "view" on top of everything.
+- **Semantic mapping** translates between the mediated schema and each underlying database (DB1, DB2, DB3). For example, it knows that "creatinine" in DB1 and "CREA_S" in DB2 mean the same thing.
+- The user asks one question and gets an answer from all the databases without knowing they're different.
+
+![[Pasted image 20261208150822.png|380]]
+
+**The three kinds of independence the user gets:**
+
+1. **Source and location**: you don't need to know where the data is stored.
+2. **Data model and syntax**: you don't need to know each database's format.
+3. **Semantic variations**: differences in naming and meaning are handled for you.
+
+Semantic mapping and interoperability are the reasons standards like FHIR exist.
+
+| Stakeholder                   | Value                                                                                                                | Concerns                                                                                                              |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| **Clinicians**                | Better diagnosis, personalised treatment, monitoring treatment response, evidence-based practice                     | Data reliability, **data overload vs actionable insights**, integration with current systems, privacy and consent     |
+| **Patients**                  | Informed decisions, **empowerment and self-management**, communication with providers, access to new treatments      | Privacy and misuse, **over-monitoring leading to anxiety**, understanding complex data, **digital literacy barriers** |
+| **Insurance**                 | Risk assessment, **fraud detection**, cost savings through early detection, tailored insurance plans                 | **Discrimination based on data**, reliability, ethics, regulation                                                     |
+| **Regulators and government** | Population health monitoring, policy from real-world data, quality standards, **responding to public health crises** | Ethical oversight, **individual rights vs public health**, equitable representation, misuse by authorities            |
+| **Researchers and pharma**    | **Faster drug discovery**, real-world evidence, **patient recruitment for trials**, drug safety monitoring           | Data quality, **consent for research use**, **bias in datasets**, ethics                                              |
+**Distinctive concerns that point to one stakeholder:**
+
+- "Data overload" → clinicians
+- "Anxiety" or "digital literacy" → patients
+- "Discrimination" or "fraud detection" → insurance
+- "Public health crisis" or "individual rights" → government
+- "Trial recruitment" or "dataset bias" → researchers and pharma
 
 
 
