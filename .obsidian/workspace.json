@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/3-Resources/uni/digital health/ch-2.md",
+                "file": "content/3-Resources/uni/digital health/ch2 - medical mobile and ambient data.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ch-2"
+              "title": "ch2 - medical mobile and ambient data"
             }
           }
         ]
@@ -189,7 +189,7 @@
   "lastOpenFiles": [
     "content/3-Resources/uni/digital health/ch1 - overview.md",
     "content/assets/Pasted image 20261206223014.png",
-    "content/3-Resources/uni/digital health/ch-2.md",
+    "content/3-Resources/uni/digital health/ch2 - medical mobile and ambient data.md",
     "content/0-Index/plan for dec.md",
     "content/0-Index/learning CICD with Azure DevOps.md",
     "content/3-Resources/tech/devops/k8s/commands.md",
