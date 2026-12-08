@@ -138,6 +138,8 @@ observe the patient at every level → collect it with sensors → fuse it → a
 
 Semantic mapping and interoperability are the reasons standards like FHIR exist.
 
+- Balancing data collection and value
+
 | Stakeholder                   | Value                                                                                                                | Concerns                                                                                                              |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | **Clinicians**                | Better diagnosis, personalised treatment, monitoring treatment response, evidence-based practice                     | Data reliability, **data overload vs actionable insights**, integration with current systems, privacy and consent     |
@@ -153,9 +155,78 @@ Semantic mapping and interoperability are the reasons standards like FHIR exist.
 - "Public health crisis" or "individual rights" → government
 - "Trial recruitment" or "dataset bias" → researchers and pharma
 
+- mechanisms to increase data privacy and security
 
+|Group|Mechanisms|Logic|
+|---|---|---|
+|**Technical**|Encryption, access control, auditing and monitoring, anonymisation, secure storage, network security|Implemented in **technology**|
+|**Administrative**|Security training, software updates and patching, risk management|**Organisational processes** and people|
+|**Legal and regulatory**|Compliance with standards and regulations (GDPR, HIPAA, ISO)|**Laws and standards**|
 
+"Give one technical, one administrative and one legal mechanism."
 
+The 10 mechanisms and their examples
+
+**1. Data encryption:** makes data unreadable to anyone without the key.
+
+- At rest: encrypted hard drives and databases.
+- In transit: **SSL/TLS** (the "https" lock in your browser).
+
+**2. Data access control:** only authorised people see specific data.
+
+- **Role-based access control (RBAC):** access by job role. A nurse sees vital signs but not billing; an admin sees billing but not diagnoses.
+- **Access control lists (ACLs):** a list per resource of which users or groups may access it.
+- **Data use agreements (DUAs):** **contracts** saying how a third party may use the data. Note that this one is a legal tool, even though it sits under access control.
+
+**3. Regular auditing and monitoring:** watching who does what.
+
+- **Logging:** recording every access and change, so you can check afterwards who opened which patient record.
+- **Intrusion detection system (IDS):** automatically watches for attacks or policy violations.
+- **Incident response plan:** a prepared plan for **what to do when a breach happens**.
+
+The slides' breach example: in 2015, attackers used **one stolen username and password**, stayed undetected for **19 days**, and affected **3.9 million patients**. Better monitoring would have caught them sooner.
+
+**4. Anonymisation and de-identification.** Learn the four techniques, because they're easy to confuse:
+
+|Technique|What it does|Example|Reversible?|
+|---|---|---|---|
+|**Pseudonymisation**|Replaces names with random IDs|"Max Müller" → "P-4821"|**Yes**, with the key table|
+|**Tokenisation**|Replaces sensitive values with placeholders|Insurance number → "TKN_93XA"|Yes, via the token vault|
+|**Generalisation**|Makes data less precise|Age 34 → "30–40"; full postcode → first 2 digits|No|
+|**Data masking**|Hides parts of the data|Phone "0761 ****89"|Usually no|
+
+The key exam distinction:
+
+- **Pseudonymised** data can be linked back to the person with a key, so under GDPR it is **still personal data**.
+- **Truly anonymised** data can't be re-identified, so GDPR no longer applies to it.
+
+The mock asked: _What is the purpose of anonymisation or pseudonymisation?_ Answer: **to protect patient privacy and ensure GDPR compliance**, while still letting the data be used for research.
+
+**5. Secure data storage:** protecting the keys and the hardware.
+
+- **TPM (Trusted Platform Module):** a chip **inside a device** (e.g. your laptop) that stores its encryption keys.
+- **HSM (Hardware Security Module):** a **separate physical device** that guards digital keys for strong authentication, used in hospital data centres.
+- The difference: a TPM is built into one machine; an HSM is a dedicated security appliance.
+
+**6. Network security**
+
+- **Firewall:** filters traffic in and out according to rules.
+- **VPN:** a secure tunnel over an insecure network, e.g. a doctor connecting from home.
+- **Network segmentation:** splits the network into subnetworks. Medical devices sit on a separate network from guest Wi-Fi, so an attacker on one can't reach the other.
+
+**7. Security training and awareness:** regular staff training, and **phishing tests**, which are fake phishing emails sent to check whether staff click. Humans are the weakest link, as the stolen-password breach showed.
+
+**8. Regular software updates and patching:** keep everything up to date, **especially EHR systems**, and patch known vulnerabilities quickly.
+
+**9. Compliance with standards and regulations:**
+
+- **HIPAA:** **US** law protecting medical information.
+- **GDPR:** **EU** data protection law.
+- **ISO/IEC 27001:** an **international standard** for information security management systems. It's a certifiable standard, not a law.
+
+Trap: HIPAA is US and GDPR is EU. Don't mix them up.
+
+**10. Risk management:** find, assess and reduce risks **before** something happens. It's proactive, unlike incident response, which is reactive. The slides add **making sure third-party vendors follow security standards**, plus regular security assessments.
 
 
 
