@@ -15,13 +15,29 @@
               "state": {
                 "file": "content/3-Resources/uni/digital health/ch2 - medical mobile and ambient data.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "ch2 - medical mobile and ambient data"
             }
+          },
+          {
+            "id": "dd357cf951b6e8a9",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,7 +201,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0f5eca85766e0b1b",
+  "active": "dd357cf951b6e8a9",
   "lastOpenFiles": [
     "content/assets/Pasted image 20261208150822.png",
     "content/assets/Pasted image 20261208150547.png",
